@@ -1,0 +1,37 @@
+[gd_scene format=3 uid="uid://cmuw5hww8qytd"]
+
+[node name="Main" type="Node2D" unique_id=1637568065]
+
+[node name="MonitorUI" type="Control" parent="." unique_id=1825513425]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="MonitorFrame" type="PanelContainer" parent="MonitorUI" unique_id=855085994]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="ScreenMargin" type="MarginContainer" parent="MonitorUI/MonitorFrame" unique_id=648953264]
+layout_mode = 2
+
+[node name="ScreenVbox" type="VBoxContainer" parent="MonitorUI/MonitorFrame/ScreenMargin" unique_id=1939773535]
+layout_mode = 2
+
+[node name="HeaderLabel" type="Label" parent="MonitorUI/MonitorFrame/ScreenMargin/ScreenVbox" unique_id=1531800290]
+layout_mode = 2
+
+[node name="NewsFeed" type="RichTextLabel" parent="MonitorUI/MonitorFrame/ScreenMargin/ScreenVbox" unique_id=1605838386]
+layout_mode = 2
+
+[node name="ButtonContainer" type="HBoxContainer" parent="MonitorUI/MonitorFrame/ScreenMargin/ScreenVbox" unique_id=1368574189]
+layout_mode = 2
+
+[node name="ApproveButton" type="Button" parent="MonitorUI/MonitorFrame/ScreenMargin/ScreenVbox/ButtonContainer" unique_id=861232427]
+layout_mode = 2
+
+[node name="CensorButton" type="Button" parent="MonitorUI/MonitorFrame/ScreenMargin/ScreenVbox/ButtonContainer" unique_id=643918366]
+layout_mode = 2
