@@ -6,7 +6,7 @@
 
 ## Tentang Proyek
 
-Berdasarkan struktur scene `main.tscn`, arah permainan yang sedang disiapkan adalah **pengalaman mengelola/memoderasi layar monitor**: pemain melihat daftar berita pada panel `NewsFeed` lalu mengambil keputusan melalui tombol **Approve** atau **Censor**. Seluruh alur tersebut masih berupa kerangka UI dan akan diisi logikanya pada tahap pengembangan berikutnya.
+Pemain melihat daftar berita pada panel `NewsFeed` lalu mengambil keputusan melalui tombol **Approve** atau **Censor**. Seluruh alur tersebut masih berupa kerangka UI dan akan diisi logikanya pada tahap pengembangan berikutnya.
 
 ## Fitur
 
@@ -87,13 +87,10 @@ Main (Node2D)
    ```
 3. Tekan **F5** (atau tombol **Play**) untuk menjalankan proyek.
 
-## Panduan Kontribusi
-
-1. Buat branch baru dari `main`, misalnya `git checkout -b fitur/nama-fitur`.
-2. Lakukan perubahan dan commit dengan pesan yang jelas.
-3. Push branch dan buka **Pull Request** ke branch `main`.
-4. Pastikan file mengikuti `.editorconfig` (UTF-8) dan `.gitattributes` (akhir baris LF).
-
 ## Lisensi
 
 Repositori ini belum memiliki file lisensi. Seluruh hak dan kepemilikan proyek berada pada tim **MingguBinAhad**.
+
+## Big Contributor
+
+- [@amel111](https://github.com/amel111) — big contributor to this project.
